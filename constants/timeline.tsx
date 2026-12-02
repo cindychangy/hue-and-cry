@@ -122,9 +122,9 @@ export const TIMELINE_DATA = [
 	{
 		year: '1994',
 		location: 'Prince George',
-		name: 'Alisha Germaine',
+		name: 'Alishia Germaine',
 		blurb:
-			'15-year-old Alishia Germaine was last seen leaving a Christmas party in Prince Rupert.',
+			'15-year-old Alishia Germaine was last seen leaving a Christmas party in Prince George.',
 		link: '/alishia-germaine',
 		photo: `${process.env.NEXT_PUBLIC_MEDIA_URL}/alishia-germaine.jpg?fit=543%2C611&ssl=1`,
 	},
@@ -158,7 +158,7 @@ export const TIMELINE_DATA = [
 		location: 'Fraser Lake',
 		name: 'Margaret Nooski',
 		blurb:
-			'Maragret was 89 years old when she went missing and was last seen hitchhiking on Highway 16. Police believe she may have been trying to get to Prince George, or headed into the bush in search of trapping territory.',
+			'Margaret was 89 years old when she went missing and was last seen hitchhiking on Highway 16. Police believe she may have been trying to get to Prince George, or headed into the bush in search of trapping territory.',
 		photo: `${process.env.NEXT_PUBLIC_MEDIA_URL}/unknown-image.png`,
 	},
 	{
@@ -166,7 +166,7 @@ export const TIMELINE_DATA = [
 		location: 'Prince Rupert',
 		name: 'Tamara Chipman',
 		blurb:
-			'Tamara was a young mother who disappeared after hitchhiking from Prince Rupert to Terrace in 2015.',
+			'Tamara was a young mother who disappeared after hitchhiking from Prince Rupert to Terrace in 2005.',
 		link: '/tamara-chipman',
 		photo: `${process.env.NEXT_PUBLIC_MEDIA_URL}/tamara-chipman-photo.jpg?fit=656%2C611&ssl=1`,
 	},
@@ -200,7 +200,7 @@ export const TIMELINE_DATA = [
 		location: 'Prince Rupert',
 		name: 'Emmalee Rose Mclean',
 		blurb:
-			'Emma was 16 years old when she was last seen out with a group of people the night before she went missing. Her body was discovered along the Prince Rupert waterfront.',
+			'Emmalee Rose was 16 years old when she was last seen out with a group of people the night before she went missing. Her body was discovered along the Prince Rupert waterfront.',
 		photo: `${process.env.NEXT_PUBLIC_MEDIA_URL}/emma-rose.png`,
 	},
 	{
