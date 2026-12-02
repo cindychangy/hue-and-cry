@@ -44,7 +44,8 @@ const postFields = `
     markDefs[] {
       _key,
       _type,
-      href
+      href,
+      openInSameWindow
     }
   },
   howToHelp[] {
@@ -57,7 +58,8 @@ const postFields = `
     markDefs[] {
       _key,
       _type,
-      href
+      href,
+      openInSameWindow
     }
   },
   podcasts[] {

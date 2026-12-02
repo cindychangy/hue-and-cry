@@ -21,6 +21,33 @@ export default defineType({
 					{ title: 'Strong', value: 'strong' },
 					{ title: 'Emphasis', value: 'em' },
 				],
+				annotations: [
+					{
+						name: 'link',
+						type: 'object',
+						title: 'Link',
+						fields: [
+							{
+								name: 'href',
+								type: 'url',
+								title: 'URL',
+								validation: (Rule) =>
+									Rule.uri({
+										allowRelative: true,
+										scheme: ['http', 'https', 'mailto', 'tel'],
+									}),
+							},
+							{
+								name: 'openInSameWindow',
+								type: 'boolean',
+								title: 'Open in the same window',
+								description:
+									'Leave this off to open the link in a new tab, which is the default.',
+								initialValue: false,
+							},
+						],
+					},
+				],
 			},
 		}),
 		defineField({

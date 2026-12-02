@@ -55,10 +55,11 @@ const contentComponent: Partial<PortableTextReactComponents> = {
 	marks: {
 		link: ({ value, children }) => (
 			<a
-				href={value.href}
+				href={value?.href}
 				className={styles.link}
-				target="_blank"
-				rel="noopener noreferrer"
+				{...(value?.openInSameWindow
+					? {}
+					: { target: '_blank', rel: 'noopener noreferrer' })}
 			>
 				{children}
 			</a>
